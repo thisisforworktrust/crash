@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Crash Your Device</title>
+    <style>
+        body {
+            background: black;
+            color: white;
+            font-family: sans-serif;
+        }
+    </style>
+</head>
+<body>
+    <h1>Crashing your device...</h1>
+    <script>
+        let i = 0;
+        while (true) {
+            const div = document.createElement('div');
+            div.style.height = '1000px';
+            div.style.width = '1000px';
+            div.style.backgroundColor = (i % 2 === 0) ? 'red' : 'blue';
+            document.body.appendChild(div);
+            i++;
+        }
+    </script>
+</body>
+</html>
